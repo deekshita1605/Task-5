@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2 class="logo">My Portfolio</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Hello, I'm Deekshita</h1>
+    <p>Web Development Intern</p>
+    <button onclick="scrollToSection('about')">Explore</button>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am a passionate web development learner. I enjoy building responsive and user-friendly websites using HTML, CSS, and JavaScript.</p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="cards">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">GitHub</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Image Carousel</h3>
+            <p>Interactive image slider using JavaScript.</p>
+        </div>
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>Responsive personal portfolio website.</p>
+        </div>
+        <div class="card">
+            <h3>To-Do List</h3>
+            <p>Task management app using Local Storage.</p>
+        </div>
+    </div>
+</section>
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required><br><br>
+
+        <input type="email" id="email" placeholder="Your Email" required><br><br>
+
+        <textarea id="message" placeholder="Your Message" rows="5" required></textarea><br><br>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 My Portfolio | Created by Deekshita</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
